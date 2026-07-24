@@ -1,0 +1,2 @@
+dataset path: C:\Users\usgaur\Downloads\diabetes.csv
+colab link:  https://colab.research.google.com/drive/1wfHpF4oNG6fSPk3eOmpGXNXGRtuFzVbg#scrollTo=1Aw80D-qooWt
